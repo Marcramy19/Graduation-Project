@@ -1,0 +1,1 @@
+"""Local adaptive data protection."""

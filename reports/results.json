@@ -1,0 +1,521 @@
+{
+  "versions": {
+    "presidio-analyzer": "2.2.362",
+    "spacy": "3.8.14",
+    "en-core-web-sm": "3.8.0",
+    "numpy": "2.5.5",
+    "cryptography": "46.0.5"
+  },
+  "runtime": {
+    "python": "3.12.16",
+    "platform": "Windows-11-10.0.26300-SP0"
+  },
+  "task_rotation": [
+    "Summarize the events in this text.",
+    "Draft an update identifying the participants. Include the age and address.",
+    "Extract the dates, then list the names and note the locations.",
+    "Prepare a contact list with the supplied details."
+  ],
+  "datasets": {
+    "openpii": {
+      "prepared_sha256": "81756a359391fedfd3bf15387a726ac83341570e15f101f2bd16fa5896348e34",
+      "documents": 120,
+      "detection": {
+        "tp": 233,
+        "fp": 488,
+        "fn": 788,
+        "precision": 0.3231622746185853,
+        "recall": 0.22820763956904996,
+        "f1": 0.2675086107921929
+      },
+      "by_type": {
+        "ADDRESS": {
+          "tp": 1,
+          "fp": 17,
+          "fn": 96,
+          "precision": 0.05555555555555555,
+          "recall": 0.010309278350515464,
+          "f1": 0.017391304347826087
+        },
+        "AGE": {
+          "tp": 8,
+          "fp": 12,
+          "fn": 44,
+          "precision": 0.4,
+          "recall": 0.15384615384615385,
+          "f1": 0.2222222222222222
+        },
+        "CARD": {
+          "tp": 2,
+          "fp": 0,
+          "fn": 20,
+          "precision": 1.0,
+          "recall": 0.09090909090909091,
+          "f1": 0.16666666666666666
+        },
+        "DATE": {
+          "tp": 86,
+          "fp": 152,
+          "fn": 37,
+          "precision": 0.36134453781512604,
+          "recall": 0.6991869918699187,
+          "f1": 0.47645429362880887
+        },
+        "DEMOGRAPHIC": {
+          "tp": 1,
+          "fp": 9,
+          "fn": 55,
+          "precision": 0.1,
+          "recall": 0.017857142857142856,
+          "f1": 0.030303030303030304
+        },
+        "EMAIL": {
+          "tp": 70,
+          "fp": 2,
+          "fn": 2,
+          "precision": 0.9722222222222222,
+          "recall": 0.9722222222222222,
+          "f1": 0.9722222222222222
+        },
+        "ID": {
+          "tp": 7,
+          "fp": 3,
+          "fn": 108,
+          "precision": 0.7,
+          "recall": 0.06086956521739131,
+          "f1": 0.112
+        },
+        "LOCATION": {
+          "tp": 30,
+          "fp": 46,
+          "fn": 94,
+          "precision": 0.39473684210526316,
+          "recall": 0.24193548387096775,
+          "f1": 0.3
+        },
+        "ORG": {
+          "tp": 0,
+          "fp": 127,
+          "fn": 0,
+          "precision": 0.0,
+          "recall": null,
+          "f1": 0.0
+        },
+        "PERSON": {
+          "tp": 26,
+          "fp": 111,
+          "fn": 207,
+          "precision": 0.1897810218978102,
+          "recall": 0.11158798283261803,
+          "f1": 0.14054054054054055
+        },
+        "PHONE": {
+          "tp": 2,
+          "fp": 8,
+          "fn": 55,
+          "precision": 0.2,
+          "recall": 0.03508771929824561,
+          "f1": 0.05970149253731343
+        },
+        "UNMAPPED:TITLE": {
+          "tp": 0,
+          "fp": 0,
+          "fn": 70,
+          "precision": null,
+          "recall": 0.0,
+          "f1": 0.0
+        },
+        "URL": {
+          "tp": 0,
+          "fp": 1,
+          "fn": 0,
+          "precision": 0.0,
+          "recall": null,
+          "f1": 0.0
+        }
+      },
+      "recognizer_sources": {
+        "spacy": 564,
+        "presidio": 42,
+        "regex": 115
+      },
+      "actions": {
+        "generalize_strong": 211,
+        "mask": 35,
+        "redact": 340,
+        "tokenize": 125,
+        "generalize": 10
+      },
+      "gold_entities": 1021,
+      "unmapped_gold": 70,
+      "leaked_gold_entities": 339,
+      "leakage_rate": 0.33202742409402547,
+      "selected_gold_entities": 233,
+      "correctly_masked_gold_entities": 233,
+      "masking_accuracy": 1.0,
+      "correctly_masked_over_all_gold": 0.22820763956904996,
+      "semantic_similarity_mean": 0.9215422824025155,
+      "privacy_pass_documents": 95,
+      "privacy_pass_with_gold_leak_documents": 85,
+      "utility_pass_documents": 120,
+      "both_pass_documents": 95,
+      "processing_time_ms_median": 43.483800000103656,
+      "processing_time_ms_mean_by_stage": {
+        "ingestion": 0.0030483333375741495,
+        "detection": 22.768839166701582,
+        "assessment": 0.18451333328357578,
+        "transforms": 0.03131833330674757,
+        "privacy_check": 14.30546166672381,
+        "utility_check": 6.040539999988444,
+        "vault": 2.5766950000464326,
+        "total": 45.910415833388164
+      }
+    },
+    "ai4privacy": {
+      "prepared_sha256": "eec5b52d161b8ddf026f5375ad739b8967636ff7d57cad63c4272723d7f409d9",
+      "documents": 120,
+      "detection": {
+        "tp": 108,
+        "fp": 184,
+        "fn": 263,
+        "precision": 0.3698630136986301,
+        "recall": 0.29110512129380056,
+        "f1": 0.3257918552036199
+      },
+      "by_type": {
+        "ACCOUNT": {
+          "tp": 4,
+          "fp": 0,
+          "fn": 18,
+          "precision": 1.0,
+          "recall": 0.18181818181818182,
+          "f1": 0.3076923076923077
+        },
+        "ADDRESS": {
+          "tp": 0,
+          "fp": 1,
+          "fn": 21,
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1": 0.0
+        },
+        "AGE": {
+          "tp": 0,
+          "fp": 2,
+          "fn": 5,
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1": 0.0
+        },
+        "CARD": {
+          "tp": 0,
+          "fp": 0,
+          "fn": 4,
+          "precision": null,
+          "recall": 0.0,
+          "f1": 0.0
+        },
+        "DATE": {
+          "tp": 20,
+          "fp": 40,
+          "fn": 6,
+          "precision": 0.3333333333333333,
+          "recall": 0.7692307692307693,
+          "f1": 0.46511627906976744
+        },
+        "DEMOGRAPHIC": {
+          "tp": 0,
+          "fp": 8,
+          "fn": 16,
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1": 0.0
+        },
+        "EMAIL": {
+          "tp": 9,
+          "fp": 0,
+          "fn": 0,
+          "precision": 1.0,
+          "recall": 1.0,
+          "f1": 1.0
+        },
+        "ID": {
+          "tp": 5,
+          "fp": 0,
+          "fn": 3,
+          "precision": 1.0,
+          "recall": 0.625,
+          "f1": 0.7692307692307693
+        },
+        "IP": {
+          "tp": 23,
+          "fp": 0,
+          "fn": 2,
+          "precision": 1.0,
+          "recall": 0.92,
+          "f1": 0.9583333333333334
+        },
+        "LOCATION": {
+          "tp": 16,
+          "fp": 22,
+          "fn": 15,
+          "precision": 0.42105263157894735,
+          "recall": 0.5161290322580645,
+          "f1": 0.463768115942029
+        },
+        "MAC_ADDRESS": {
+          "tp": 0,
+          "fp": 3,
+          "fn": 0,
+          "precision": 0.0,
+          "recall": null,
+          "f1": 0.0
+        },
+        "ORG": {
+          "tp": 2,
+          "fp": 79,
+          "fn": 2,
+          "precision": 0.024691358024691357,
+          "recall": 0.5,
+          "f1": 0.047058823529411764
+        },
+        "PERSON": {
+          "tp": 22,
+          "fp": 26,
+          "fn": 33,
+          "precision": 0.4583333333333333,
+          "recall": 0.4,
+          "f1": 0.42718446601941745
+        },
+        "PHONE": {
+          "tp": 0,
+          "fp": 0,
+          "fn": 17,
+          "precision": null,
+          "recall": 0.0,
+          "f1": 0.0
+        },
+        "SECRET": {
+          "tp": 0,
+          "fp": 1,
+          "fn": 16,
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1": 0.0
+        },
+        "UNMAPPED:ACCOUNTNAME": {
+          "tp": 0,
+          "fp": 0,
+          "fn": 6,
+          "precision": null,
+          "recall": 0.0,
+          "f1": 0.0
+        },
+        "UNMAPPED:AMOUNT": {
+          "tp": 0,
+          "fp": 0,
+          "fn": 4,
+          "precision": null,
+          "recall": 0.0,
+          "f1": 0.0
+        },
+        "UNMAPPED:CREDITCARDISSUER": {
+          "tp": 0,
+          "fp": 0,
+          "fn": 3,
+          "precision": null,
+          "recall": 0.0,
+          "f1": 0.0
+        },
+        "UNMAPPED:CURRENCY": {
+          "tp": 0,
+          "fp": 0,
+          "fn": 2,
+          "precision": null,
+          "recall": 0.0,
+          "f1": 0.0
+        },
+        "UNMAPPED:CURRENCYCODE": {
+          "tp": 0,
+          "fp": 0,
+          "fn": 1,
+          "precision": null,
+          "recall": 0.0,
+          "f1": 0.0
+        },
+        "UNMAPPED:CURRENCYNAME": {
+          "tp": 0,
+          "fp": 0,
+          "fn": 1,
+          "precision": null,
+          "recall": 0.0,
+          "f1": 0.0
+        },
+        "UNMAPPED:CURRENCYSYMBOL": {
+          "tp": 0,
+          "fp": 0,
+          "fn": 5,
+          "precision": null,
+          "recall": 0.0,
+          "f1": 0.0
+        },
+        "UNMAPPED:EYECOLOR": {
+          "tp": 0,
+          "fp": 0,
+          "fn": 1,
+          "precision": null,
+          "recall": 0.0,
+          "f1": 0.0
+        },
+        "UNMAPPED:HEIGHT": {
+          "tp": 0,
+          "fp": 0,
+          "fn": 2,
+          "precision": null,
+          "recall": 0.0,
+          "f1": 0.0
+        },
+        "UNMAPPED:JOBAREA": {
+          "tp": 0,
+          "fp": 0,
+          "fn": 6,
+          "precision": null,
+          "recall": 0.0,
+          "f1": 0.0
+        },
+        "UNMAPPED:JOBTITLE": {
+          "tp": 0,
+          "fp": 0,
+          "fn": 5,
+          "precision": null,
+          "recall": 0.0,
+          "f1": 0.0
+        },
+        "UNMAPPED:JOBTYPE": {
+          "tp": 0,
+          "fp": 0,
+          "fn": 9,
+          "precision": null,
+          "recall": 0.0,
+          "f1": 0.0
+        },
+        "UNMAPPED:MAC": {
+          "tp": 0,
+          "fp": 0,
+          "fn": 4,
+          "precision": null,
+          "recall": 0.0,
+          "f1": 0.0
+        },
+        "UNMAPPED:MASKEDNUMBER": {
+          "tp": 0,
+          "fp": 0,
+          "fn": 9,
+          "precision": null,
+          "recall": 0.0,
+          "f1": 0.0
+        },
+        "UNMAPPED:NEARBYGPSCOORDINATE": {
+          "tp": 0,
+          "fp": 0,
+          "fn": 6,
+          "precision": null,
+          "recall": 0.0,
+          "f1": 0.0
+        },
+        "UNMAPPED:ORDINALDIRECTION": {
+          "tp": 0,
+          "fp": 0,
+          "fn": 3,
+          "precision": null,
+          "recall": 0.0,
+          "f1": 0.0
+        },
+        "UNMAPPED:PREFIX": {
+          "tp": 0,
+          "fp": 0,
+          "fn": 12,
+          "precision": null,
+          "recall": 0.0,
+          "f1": 0.0
+        },
+        "UNMAPPED:USERAGENT": {
+          "tp": 0,
+          "fp": 0,
+          "fn": 9,
+          "precision": null,
+          "recall": 0.0,
+          "f1": 0.0
+        },
+        "UNMAPPED:USERNAME": {
+          "tp": 0,
+          "fp": 0,
+          "fn": 10,
+          "precision": null,
+          "recall": 0.0,
+          "f1": 0.0
+        },
+        "UNMAPPED:VEHICLEVIN": {
+          "tp": 0,
+          "fp": 0,
+          "fn": 3,
+          "precision": null,
+          "recall": 0.0,
+          "f1": 0.0
+        },
+        "UNMAPPED:VEHICLEVRM": {
+          "tp": 0,
+          "fp": 0,
+          "fn": 2,
+          "precision": null,
+          "recall": 0.0,
+          "f1": 0.0
+        },
+        "URL": {
+          "tp": 7,
+          "fp": 2,
+          "fn": 2,
+          "precision": 0.7777777777777778,
+          "recall": 0.7777777777777778,
+          "f1": 0.7777777777777778
+        }
+      },
+      "recognizer_sources": {
+        "spacy": 230,
+        "presidio": 49,
+        "regex": 13
+      },
+      "actions": {
+        "generalize": 21,
+        "redact": 170,
+        "tokenize": 42,
+        "generalize_strong": 50,
+        "mask": 9
+      },
+      "gold_entities": 371,
+      "unmapped_gold": 103,
+      "leaked_gold_entities": 128,
+      "leakage_rate": 0.3450134770889488,
+      "selected_gold_entities": 108,
+      "correctly_masked_gold_entities": 108,
+      "masking_accuracy": 1.0,
+      "correctly_masked_over_all_gold": 0.29110512129380056,
+      "semantic_similarity_mean": 0.936760637164116,
+      "privacy_pass_documents": 110,
+      "privacy_pass_with_gold_leak_documents": 76,
+      "utility_pass_documents": 120,
+      "both_pass_documents": 110,
+      "processing_time_ms_median": 26.279300000169314,
+      "processing_time_ms_mean_by_stage": {
+        "ingestion": 0.0020616666915884707,
+        "detection": 13.370089166687649,
+        "assessment": 0.08515333330099868,
+        "transforms": 0.016788333353664104,
+        "privacy_check": 8.439255000037823,
+        "utility_check": 3.3905441666168676,
+        "vault": 1.4786841666288335,
+        "total": 26.782575833317424
+      }
+    }
+  }
+}

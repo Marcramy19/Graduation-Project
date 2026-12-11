@@ -1,0 +1,8 @@
+.venv*/
+.setup/
+__pycache__/
+.pytest_cache/
+data/
+/[Dd]ocs/
+*.sqlite3*
+*.key

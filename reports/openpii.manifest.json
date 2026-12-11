@@ -1,0 +1,33 @@
+{
+  "source": "openpii",
+  "dataset": "ai4privacy/pii-masking-openpii-1m",
+  "origin": "https://huggingface.co/datasets/ai4privacy/pii-masking-openpii-1m/resolve/ecfdc547f4a0955600cfe6ab98ba2a162207fcc0/data/validation.jsonl",
+  "count": 120,
+  "pool_limit": 512,
+  "seed": 20261219,
+  "scanned": 60969,
+  "non_english": 60457,
+  "eligible_pool": 512,
+  "prepared_sha256": "81756a359391fedfd3bf15387a726ac83341570e15f101f2bd16fa5896348e34",
+  "labels": {
+    "AGE": 52,
+    "BUILDINGNUM": 46,
+    "CITY": 76,
+    "CREDITCARDNUMBER": 22,
+    "DATE": 123,
+    "DRIVERLICENSENUM": 28,
+    "EMAIL": 72,
+    "GENDER": 32,
+    "GIVENNAME": 127,
+    "IDCARDNUM": 28,
+    "PASSPORTNUM": 23,
+    "SEX": 24,
+    "SOCIALNUM": 18,
+    "STREET": 51,
+    "SURNAME": 106,
+    "TAXNUM": 18,
+    "TELEPHONENUM": 57,
+    "TITLE": 70,
+    "ZIPCODE": 48
+  }
+}
